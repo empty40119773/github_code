@@ -1,2 +1,2 @@
 print ("sample03")
-print ("add new version git")
+print ("add new github version ")
